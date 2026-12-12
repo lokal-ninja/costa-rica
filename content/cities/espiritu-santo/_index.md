@@ -1,6 +1,6 @@
 ---
 title: Espíritu Santo
 url: /espiritu-santo/
-latitude: 9.992
-longitude: -84.668
+latitude: 9.996
+longitude: -84.664
 ---

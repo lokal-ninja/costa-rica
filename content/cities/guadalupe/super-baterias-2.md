@@ -1,5 +1,5 @@
 ---
-title: "Súper Baterías"
+title: "Super Baterías"
 url: /guadalupe/super-baterias-2/
-shop: piezas de automóviles
+shop: general
 ---
